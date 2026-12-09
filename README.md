@@ -31,7 +31,6 @@ A scheduled GitHub Actions job runs `build.py` about every 15 minutes. It fetche
 ## Notes and limits
 - Market data comes from free public sources, may be delayed, and isn't official exchange data. News comes from third-party feeds.
 - GitHub scheduled runs are best-effort and can start late or be skipped at busy times.
-- Each run adds a small `data: update` commit; this is how state is kept between runs.
 - The history popup only covers symbols saved in the latest build.
 
 ## Disclaimer
